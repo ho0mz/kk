@@ -43,7 +43,7 @@ console.log(sumOfDigitsInString('5 apples and 3 oranges'));
 
 //5
 const checkChars = (str, target, replacement) => {
-    if (!str.includes(target)) {r
+    if (!str.includes(target)) {
         return 'Error';
     }
     return str.split(target).join(replacement);
